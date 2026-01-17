@@ -1,0 +1,10 @@
+<viewsettings>
+    <viewport x="0" y="0" zoom="300"/>
+    <scheme name="real world">
+        <opengl opengl_antialias="true"/>
+        <background backgroundColor="52,52,52" showGrid="false"/>
+        <edges laneWidth="3.2" showLaneDirection="false" showRoadMarkings="true" />
+        <vehicles vehicleSize="1.0" vehicleQuality="3" showBlinker="true" showMinGap="false" />
+        <junctions drawFill="true" drawOutline="true" showTLS="true" />
+    </scheme>
+</viewsettings>

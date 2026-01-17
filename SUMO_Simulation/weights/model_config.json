@@ -1,0 +1,70 @@
+{
+  "model_type": "LSTM",
+  "architecture": {
+    "hidden_size": 128,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "bidirectional": true
+  },
+  "data": {
+    "seq_length": 50,
+    "pred_horizon": 10,
+    "n_features": 6,
+    "n_targets": 4,
+    "feature_cols": [
+      "processed_position",
+      "processed_speed",
+      "processed_accer",
+      "processed_jerk",
+      "length",
+      "local_time"
+    ],
+    "target_cols": [
+      "processed_position",
+      "processed_speed",
+      "processed_accer",
+      "processed_jerk"
+    ]
+  },
+  "training": {
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "loss_function": "MSE",
+    "epochs_trained": 50
+  },
+  "performance": {
+    "best_val_loss": 0.06637907008772191,
+    "test_loss": 0.07173691458762096
+  },
+  "normalization": {
+    "scaler_X_mean": [
+      68.7019658132942,
+      6.247493340863239,
+      0.046559544219576525,
+      0.009660884223954978,
+      4.731802123587351,
+      9.642361372131136
+    ],
+    "scaler_X_std": [
+      77.49217615829843,
+      6.73435323181076,
+      0.6910445655175863,
+      0.5151149617061931,
+      0.4939726634279596,
+      4.875683867132626
+    ],
+    "scaler_y_mean": [
+      78.07713824744732,
+      6.3253821132896455,
+      0.05919654412522663,
+      0.005974447559193799
+    ],
+    "scaler_y_std": [
+      84.91609436842303,
+      6.769653179050027,
+      0.6809197180406016,
+      0.5045401661370886
+    ]
+  }
+}
